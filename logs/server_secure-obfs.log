@@ -1,0 +1,9 @@
+[22:59:24] [HTTPS-SRV] Listening on https://127.0.0.1:5443/api/obfs (TLS cert=certs/server.crt)
+[22:59:24] [SRV] Mode=Secure OBFS | Encrypt=True (key_fp=0c32f18f1c33) | Carrier=HTTPS
+[22:59:31] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
+[23:00:04] [CRYPTO] Encrypted 94B JSON -> 204B | gAAAAABrLXnEk8muTe7DxDJo2QRf2-4uw-P--3VY0MRTfAKeDkVD5J6Sda2afV5xrBLhfIbqE4lk...
+[23:00:04] [HTTPS-SRV] Queued frame for HTTPS response (204B | gAAAAABrLXnEk8muTe7DxDJo2QRf2-4uw-P--3VY0MRTfAKeDkVD5J6Sda2afV5xrBLhfIbqE4lk...)
+[23:00:04] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (204B | gAAAAABrLXnEk8muTe7DxDJo2QRf2-4uw-P--3VY0MRTfAKeDkVD5J6Sda2afV5xrBLhfIbqE4lk...)
+[23:00:18] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (204B | gAAAAABrLXnSEMt-O3PXWaFjVK4MjeyoBwEh5KZfMX9KrwJJi9xIxDN4SgB8U-rD_NfVYySrxfiE...)
+[23:00:18] [CRYPTO] Decrypted 204B ciphertext -> 94B JSON OK
+[23:01:12] [HTTPS-SRV] HTTPS carrier stopped
