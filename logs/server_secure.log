@@ -1,0 +1,18 @@
+[18:49:59] [TCP-SRV] Listening on 127.0.0.1:5400 (4B length prefixead framing)
+[18:49:59] [SRV] Mode=Secure | Encrypt=True (key_fp=0c32f18f1c33) | Carrier=TCP
+[18:50:00] [TCP-SRV] Client connected from 127.0.0.1:57616
+[18:50:21] [TCP-SRV] RECV frame (248B | gAAAAABrLpC9L21FhUz39mLiyPbSpnwQwlJK49sxy9_wLRbrRy4rXXR7Lvq2IaIkPL4gpG2HGNfu...)
+[18:50:21] [CRYPTO] Decrypted 248B ciphertext -> 116B JSON OK
+[18:50:34] [CRYPTO] Encrypted 124B JSON -> 248B | gAAAAABrLpDKfxOwu-k1p10j0prh0EFsvdRmdZkDypyJ2XKPvx_qnjfjjwop-pd0Zk6CXsPqo8w7...
+[18:50:34] [TCP-SRV] SENT frame (248B | gAAAAABrLpDKfxOwu-k1p10j0prh0EFsvdRmdZkDypyJ2XKPvx_qnjfjjwop-pd0Zk6CXsPqo8w7...)
+[18:50:47] [TCP-SRV] RECV frame (632B | gAAAAABrLpDX7pXw28WAJ07P-FnSp8BL7X8BA72VFYRqwsonuitzQ-RrGZc_t50LoFjeNysGwg-h...)
+[18:50:47] [CRYPTO] Decrypted 632B ciphertext -> 415B JSON OK
+[18:50:47] [FILE OK] Saved 'received/server\secure\client_note.txt' (180B, sha256=6b6a79fbae83c6a99db65a3bc1881989b66302d1a1c4d847b92815fec7c55d4f MATCH)
+[18:50:50] [CRYPTO] Encrypted 65713B JSON -> 87716B | gAAAAABrLpDaNrzwd7WwQl0rrIFVnQv6ss5RS8qSNtX9sswv2LwFrw0IsVKBlO4TkQFlztUEn3SJ...
+[18:50:50] [TCP-SRV] SENT frame (87716B | gAAAAABrLpDaNrzwd7WwQl0rrIFVnQv6ss5RS8qSNtX9sswv2LwFrw0IsVKBlO4TkQFlztUEn3SJ...)
+[18:55:35] [TCP-SRV] Client 127.0.0.1:57616 disconnected
+[18:55:51] [TCP-SRV] Client connected from 127.0.0.1:62916
+[18:56:03] [TCP-SRV] RECV frame (248B | gAAAAABrLpITMC1k7SBABdxDSpoxNOvLjlquB_VCuW_VsEaDCy8kmuH1uM13Ub_JMN9b5xnWAqJP...)
+[18:56:03] [CRYPTO REJECT] WRONG_KEY_OR_CORRUPT: Fernet decryption failed (wrong shared key, plaintext on secure channel, or tampered ciphertext) (wire=248B | gAAAAABrLpITMC1k7SBABdxDSpoxNOvLjlquB_VCuW_VsEaD...)
+[18:59:11] [TCP-SRV] Client 127.0.0.1:62916 disconnected
+[18:59:12] [TCP-SRV] Server carrier stopped

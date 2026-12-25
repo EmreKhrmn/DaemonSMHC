@@ -1,115 +1,115 @@
-DaemonSMHC Automated Verification Run - 2026-12-25 18:31:25
+DaemonSMHC Automated Verification Run - 2026-12-25 18:39:47
 ==========================================================================
-[18:31:25] [SETUP] Sample files ready: samples\client_note.txt (180B) & samples\server_blob.bin (49152B)
-[18:31:25] [MODE] === Testing Mode: Default (default) | encrypt=False | https=False | port=16400 ===
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16400 (4B length prefixead framing)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:65057
-[18:31:25] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16400 (4B length-prefixed framing)
-[18:31:25] [VERIFY] No app-layer encryption confirmed on wire: 88B | {"sender":"Client","text":"Hello Server in Default mode!","t...
-[18:31:25] [CLI-CARRIER] [TCP-CLI] SENT frame (88B | {"sender":"Client","text":"Hello Server in Default mode!","ts":1798212685,"t...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] RECV frame (88B | {"sender":"Client","text":"Hello Server in Default mode!","ts":1798212685,"t...)
-[18:31:25] [VERIFY] Server received TEXT: 'Hello Server in Default mode!'
-[18:31:25] [SRV-CARRIER] [TCP-SRV] SENT frame (99B | {"sender":"Server","text":"Hello Client back from Server (Default)!","ts":17...)
-[18:31:25] [CLI-CARRIER] [TCP-CLI] RECV frame (99B | {"sender":"Server","text":"Hello Client back from Server (Default)!","ts":17...)
-[18:31:25] [VERIFY] Client received TEXT: 'Hello Client back from Server (Default)!'
-[18:31:25] [CLI-CARRIER] [TCP-CLI] SENT frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] RECV frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
-[18:31:25] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_default\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] SENT frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
-[18:31:25] [CLI-CARRIER] [TCP-CLI] RECV frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
-[18:31:25] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_default\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
-[18:31:25] [PASS] Mode Default (default) PASSED all bidirectional text, file, and carrier checks.
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:65057 disconnected
-[18:31:25] [CLI-CARRIER] [TCP-CLI] Client carrier closed
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
-[18:31:25] [MODE] === Testing Mode: Secure (secure) | encrypt=True | https=False | port=16401 ===
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16401 (4B length prefixead framing)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:65060
-[18:31:25] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16401 (4B length-prefixed framing)
-[18:31:25] [VERIFY] App-layer encryption confirmed on wire: 204B | gAAAAABrLoxNrZcWCy40sC15AKmHjJWzdLSUk80KiGDRTpp3OkYeGJ8eqksg...
-[18:31:25] [CLI-CARRIER] [TCP-CLI] SENT frame (204B | gAAAAABrLoxNrZcWCy40sC15AKmHjJWzdLSUk80KiGDRTpp3OkYeGJ8eqksgD_vZ3G1F9BEuMjcM...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] RECV frame (204B | gAAAAABrLoxNrZcWCy40sC15AKmHjJWzdLSUk80KiGDRTpp3OkYeGJ8eqksgD_vZ3G1F9BEuMjcM...)
-[18:31:25] [VERIFY] Server received TEXT: 'Hello Server in Secure mode!'
-[18:31:25] [SRV-CARRIER] [TCP-SRV] SENT frame (228B | gAAAAABrLoxNIatgkcmeZF4oHcA6jMAfosj9b4P6cAbxRf95Rv4tUyLDLjgSpc8Wmy6i_xGJVb4p...)
-[18:31:25] [CLI-CARRIER] [TCP-CLI] RECV frame (228B | gAAAAABrLoxNIatgkcmeZF4oHcA6jMAfosj9b4P6cAbxRf95Rv4tUyLDLjgSpc8Wmy6i_xGJVb4p...)
-[18:31:25] [VERIFY] Client received TEXT: 'Hello Client back from Server (Secure)!'
-[18:31:25] [CLI-CARRIER] [TCP-CLI] SENT frame (632B | gAAAAABrLoxNgx1iPfqbCAlVbXnlmEcVocRGP8WHwvyg7Qyf3rBG5Dr__iYnktr_PW-UtppT_Qk-...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] RECV frame (632B | gAAAAABrLoxNgx1iPfqbCAlVbXnlmEcVocRGP8WHwvyg7Qyf3rBG5Dr__iYnktr_PW-UtppT_Qk-...)
-[18:31:25] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_secure\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
-[18:31:25] [SRV-CARRIER] [TCP-SRV] SENT frame (87716B | gAAAAABrLoxNiVcDyqaPVfGNjoDV5NoMiNsFMePPuVXXj63-PnBxqM2NnZ5kxvd65mKT-0ysahxv...)
-[18:31:25] [CLI-CARRIER] [TCP-CLI] RECV frame (87716B | gAAAAABrLoxNiVcDyqaPVfGNjoDV5NoMiNsFMePPuVXXj63-PnBxqM2NnZ5kxvd65mKT-0ysahxv...)
-[18:31:25] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_secure\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
-[18:31:25] [PASS] Mode Secure (secure) PASSED all bidirectional text, file, and carrier checks.
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:65060 disconnected
-[18:31:25] [CLI-CARRIER] [TCP-CLI] Client carrier closed
-[18:31:25] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
-[18:31:25] [MODE] === Testing Mode: OBFS (obfs) | encrypt=False | https=True | port=16443 ===
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16443/api/obfs (TLS cert=certs/server.crt)
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
-[18:31:25] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16443/api/obfs -> 200 (DaemonSMHC OK (obfs)) [verified via certs/server.crt]
-[18:31:25] [VERIFY] No app-layer encryption confirmed on wire: 85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":...
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":1798212685,"type...)
-[18:31:25] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":1798212685,"type...)
-[18:31:25] [VERIFY] Server received TEXT: 'Hello Server in OBFS mode!'
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
-[18:31:25] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
-[18:31:25] [VERIFY] Client received TEXT: 'Hello Client back from Server (OBFS)!'
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
-[18:31:25] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
-[18:31:25] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_obfs\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
-[18:31:25] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
-[18:31:25] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
-[18:31:25] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_obfs\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
-[18:31:25] [VERIFY] HTTPS OBFS carrier confirmed (TLS + POST/GET /api/obfs request/response bodies).
-[18:31:25] [PASS] Mode OBFS (obfs) PASSED all bidirectional text, file, and carrier checks.
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
-[18:31:26] [MODE] === Testing Mode: Secure OBFS (secure-obfs) | encrypt=True | https=True | port=16444 ===
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16444/api/obfs (TLS cert=certs/server.crt)
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16444/api/obfs -> 200 (DaemonSMHC OK (secure-obfs)) [verified via certs/server.crt]
-[18:31:26] [VERIFY] App-layer encryption confirmed on wire: 204B | gAAAAABrLoxOEV5PTRdg0rqoszrJbz9RLQBRUDGBxfTu5FmtkpzL-ekA7OSd...
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (204B | gAAAAABrLoxOEV5PTRdg0rqoszrJbz9RLQBRUDGBxfTu5FmtkpzL-ekA7OSdbLkC5VEPh2hNJJuF...)
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (204B | gAAAAABrLoxOEV5PTRdg0rqoszrJbz9RLQBRUDGBxfTu5FmtkpzL-ekA7OSdbLkC5VEPh2hNJJuF...)
-[18:31:26] [VERIFY] Server received TEXT: 'Hello Server in Secure OBFS mode!'
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (228B | gAAAAABrLoxOiq4k8Aye33LdPU_UoDgyNZSQiupBWtZFB7Q05xjh3-aOsUL2lESBUWbXBbnsaDoP...)
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (228B | gAAAAABrLoxOiq4k8Aye33LdPU_UoDgyNZSQiupBWtZFB7Q05xjh3-aOsUL2lESBUWbXBbnsaDoP...)
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (228B | gAAAAABrLoxOiq4k8Aye33LdPU_UoDgyNZSQiupBWtZFB7Q05xjh3-aOsUL2lESBUWbXBbnsaDoP...)
-[18:31:26] [VERIFY] Client received TEXT: 'Hello Client back from Server (Secure OBFS)!'
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (632B | gAAAAABrLoxOQq51j2tWc_ZShh-gvAxTFi8pdGzAs39nEFal582gItge1pSDf5om0XDPw536Wk1Y...)
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (632B | gAAAAABrLoxOQq51j2tWc_ZShh-gvAxTFi8pdGzAs39nEFal582gItge1pSDf5om0XDPw536Wk1Y...)
-[18:31:26] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_secure-obfs\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (87716B | gAAAAABrLoxOBVo2jn-rkRKAeg0CNPS_BY75BJsuaJQW7_CFEurv6qyu481rQoz6e3PMafwP_Wac...)
-[18:31:26] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (87716B | gAAAAABrLoxOBVo2jn-rkRKAeg0CNPS_BY75BJsuaJQW7_CFEurv6qyu481rQoz6e3PMafwP_Wac...)
-[18:31:26] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (87716B | gAAAAABrLoxOBVo2jn-rkRKAeg0CNPS_BY75BJsuaJQW7_CFEurv6qyu481rQoz6e3PMafwP_Wac...)
-[18:31:26] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_secure-obfs\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
-[18:31:26] [VERIFY] HTTPS OBFS carrier confirmed (TLS + POST/GET /api/obfs request/response bodies).
-[18:31:26] [PASS] Mode Secure OBFS (secure-obfs) PASSED all bidirectional text, file, and carrier checks.
-[18:31:27] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
-[18:31:27] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
-[18:31:27] [WRONG-KEY] === Testing Wrong-Key Rejection in Secure (secure) | port=16402 ===
-[18:31:27] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16402 (4B length prefixead framing)
-[18:31:28] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:58060
-[18:31:28] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16402 (4B length-prefixed framing)
-[18:31:28] [CLI-CARRIER] [TCP-CLI] SENT frame (228B | gAAAAABrLoxQl3n40hQhNItOBLvlEq3YLpA0MaNZ30ZZDP3kFwwdgRVmGCOMKdQ2v2X2a8JmO22f...)
-[18:31:28] [SRV-CARRIER] [TCP-SRV] RECV frame (228B | gAAAAABrLoxQl3n40hQhNItOBLvlEq3YLpA0MaNZ30ZZDP3kFwwdgRVmGCOMKdQ2v2X2a8JmO22f...)
-[18:31:28] [PASS] Wrong-key rejection PASSED in Secure: WRONG_KEY_OR_CORRUPT: Fernet decryption failed (wrong shared key, plaintext on secure channel, or tampered ciphertext)
-[18:31:28] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:58060 disconnected
-[18:31:28] [CLI-CARRIER] [TCP-CLI] Client carrier closed
-[18:31:28] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
-[18:31:28] [WRONG-KEY] === Testing Wrong-Key Rejection in Secure OBFS (secure-obfs) | port=16445 ===
-[18:31:28] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16445/api/obfs (TLS cert=certs/server.crt)
-[18:31:28] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16445/api/obfs -> 200 (DaemonSMHC OK (secure-obfs)) [verified via certs/server.crt]
-[18:31:28] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
-[18:31:28] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (228B | gAAAAABrLoxQB-oFYvj2aj_Nu-ItYrvH2ZVFaRO-_EcUv8ZYFbeSLHH7Z4TePsDvXfwWjDVeTD3F...)
-[18:31:28] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (228B | gAAAAABrLoxQB-oFYvj2aj_Nu-ItYrvH2ZVFaRO-_EcUv8ZYFbeSLHH7Z4TePsDvXfwWjDVeTD3F...)
-[18:31:28] [PASS] Wrong-key rejection PASSED in Secure OBFS: WRONG_KEY_OR_CORRUPT: Fernet decryption failed (wrong shared key, plaintext on secure channel, or tampered ciphertext)
-[18:31:29] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
-[18:31:29] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
-[18:31:29] [SUMMARY] ====================================================================
-[18:31:29] [SUMMARY] ALL 4 MODES + WRONG-KEY REJECTION PASSED
-[18:31:29] [SUMMARY] Modes verified: Default, Secure, OBFS, Secure OBFS
-[18:31:29] [SUMMARY] Saved full evidence log: evidence\test_all_modes.log
-[18:31:29] [SUMMARY] ====================================================================
+[18:39:47] [SETUP] Sample files ready: samples\client_note.txt (180B) & samples\server_blob.bin (49152B)
+[18:39:47] [MODE] === Testing Mode: Default (default) | encrypt=False | https=False | port=16400 ===
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16400 (4B length prefixead framing)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:51432
+[18:39:47] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16400 (4B length-prefixed framing)
+[18:39:47] [VERIFY] No app-layer encryption confirmed on wire: 88B | {"sender":"Client","text":"Hello Server in Default mode!","t...
+[18:39:47] [CLI-CARRIER] [TCP-CLI] SENT frame (88B | {"sender":"Client","text":"Hello Server in Default mode!","ts":1798213187,"t...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] RECV frame (88B | {"sender":"Client","text":"Hello Server in Default mode!","ts":1798213187,"t...)
+[18:39:47] [VERIFY] Server received TEXT: 'Hello Server in Default mode!'
+[18:39:47] [SRV-CARRIER] [TCP-SRV] SENT frame (99B | {"sender":"Server","text":"Hello Client back from Server (Default)!","ts":17...)
+[18:39:47] [CLI-CARRIER] [TCP-CLI] RECV frame (99B | {"sender":"Server","text":"Hello Client back from Server (Default)!","ts":17...)
+[18:39:47] [VERIFY] Client received TEXT: 'Hello Client back from Server (Default)!'
+[18:39:47] [CLI-CARRIER] [TCP-CLI] SENT frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] RECV frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:39:47] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_default\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] SENT frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:39:47] [CLI-CARRIER] [TCP-CLI] RECV frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:39:47] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_default\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
+[18:39:47] [PASS] Mode Default (default) PASSED all bidirectional text, file, and carrier checks.
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:51432 disconnected
+[18:39:47] [CLI-CARRIER] [TCP-CLI] Client carrier closed
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
+[18:39:47] [MODE] === Testing Mode: Secure (secure) | encrypt=True | https=False | port=16401 ===
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16401 (4B length prefixead framing)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:51436
+[18:39:47] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16401 (4B length-prefixed framing)
+[18:39:47] [VERIFY] App-layer encryption confirmed on wire: 204B | gAAAAABrLo5Dfq8sKgBjqk6EmQeFQdxKo6vydTtUUOD2E1vcOBarHfMCcfND...
+[18:39:47] [CLI-CARRIER] [TCP-CLI] SENT frame (204B | gAAAAABrLo5Dfq8sKgBjqk6EmQeFQdxKo6vydTtUUOD2E1vcOBarHfMCcfNDD6dyV8GGHKJSkCt0...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] RECV frame (204B | gAAAAABrLo5Dfq8sKgBjqk6EmQeFQdxKo6vydTtUUOD2E1vcOBarHfMCcfNDD6dyV8GGHKJSkCt0...)
+[18:39:47] [VERIFY] Server received TEXT: 'Hello Server in Secure mode!'
+[18:39:47] [SRV-CARRIER] [TCP-SRV] SENT frame (228B | gAAAAABrLo5Dsi_Hla_mqb3C23kT8sGQmlqmJYUsYcq6xUeLU4foSLHFtTPaOU6HoyRqCwauHZUx...)
+[18:39:47] [CLI-CARRIER] [TCP-CLI] RECV frame (228B | gAAAAABrLo5Dsi_Hla_mqb3C23kT8sGQmlqmJYUsYcq6xUeLU4foSLHFtTPaOU6HoyRqCwauHZUx...)
+[18:39:47] [VERIFY] Client received TEXT: 'Hello Client back from Server (Secure)!'
+[18:39:47] [CLI-CARRIER] [TCP-CLI] SENT frame (632B | gAAAAABrLo5DN1eJx9lbVPUWUPWayjsKQXMNU-ACIEXXiDjaim4BMdn07IvTQAipssH_p6_fwz9q...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] RECV frame (632B | gAAAAABrLo5DN1eJx9lbVPUWUPWayjsKQXMNU-ACIEXXiDjaim4BMdn07IvTQAipssH_p6_fwz9q...)
+[18:39:47] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_secure\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
+[18:39:47] [SRV-CARRIER] [TCP-SRV] SENT frame (87716B | gAAAAABrLo5Dabwve5d_hMn0wI00vgkLFH-4MDsNPJIxuETEtzIgVX1pPM58QzzOKhyf4il4NBQT...)
+[18:39:47] [CLI-CARRIER] [TCP-CLI] RECV frame (87716B | gAAAAABrLo5Dabwve5d_hMn0wI00vgkLFH-4MDsNPJIxuETEtzIgVX1pPM58QzzOKhyf4il4NBQT...)
+[18:39:47] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_secure\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
+[18:39:47] [PASS] Mode Secure (secure) PASSED all bidirectional text, file, and carrier checks.
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:51436 disconnected
+[18:39:47] [CLI-CARRIER] [TCP-CLI] Client carrier closed
+[18:39:47] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
+[18:39:47] [MODE] === Testing Mode: OBFS (obfs) | encrypt=False | https=True | port=16443 ===
+[18:39:47] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16443/api/obfs (TLS cert=certs/server.crt)
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16443/api/obfs -> 200 (DaemonSMHC OK (obfs)) [verified via certs/server.crt]
+[18:39:48] [VERIFY] No app-layer encryption confirmed on wire: 85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":...
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":1798213188,"type...)
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (85B | {"sender":"Client","text":"Hello Server in OBFS mode!","ts":1798213188,"type...)
+[18:39:48] [VERIFY] Server received TEXT: 'Hello Server in OBFS mode!'
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (96B | {"sender":"Server","text":"Hello Client back from Server (OBFS)!","ts":17982...)
+[18:39:48] [VERIFY] Client received TEXT: 'Hello Client back from Server (OBFS)!'
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:39:48] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_obfs\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:39:48] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:39:48] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_obfs\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
+[18:39:48] [VERIFY] HTTPS OBFS carrier confirmed (TLS + POST/GET /api/obfs request/response bodies).
+[18:39:48] [PASS] Mode OBFS (obfs) PASSED all bidirectional text, file, and carrier checks.
+[18:39:48] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
+[18:39:49] [MODE] === Testing Mode: Secure OBFS (secure-obfs) | encrypt=True | https=True | port=16444 ===
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16444/api/obfs (TLS cert=certs/server.crt)
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
+[18:39:49] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16444/api/obfs -> 200 (DaemonSMHC OK (secure-obfs)) [verified via certs/server.crt]
+[18:39:49] [VERIFY] App-layer encryption confirmed on wire: 204B | gAAAAABrLo5F8_y6kUc6ysiKHjs8jNgIqsg-bbs1dgxY4xiMJ5jCnsppNLeH...
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (204B | gAAAAABrLo5F8_y6kUc6ysiKHjs8jNgIqsg-bbs1dgxY4xiMJ5jCnsppNLeHTUPCzmLqSnOujtsQ...)
+[18:39:49] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (204B | gAAAAABrLo5F8_y6kUc6ysiKHjs8jNgIqsg-bbs1dgxY4xiMJ5jCnsppNLeHTUPCzmLqSnOujtsQ...)
+[18:39:49] [VERIFY] Server received TEXT: 'Hello Server in Secure OBFS mode!'
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (228B | gAAAAABrLo5FSXJj37aYaWUUjlfUNtNCoSqNGK11xdqwHju4ZWlWMaU2JL66JP4r9V0mlUUEe9DY...)
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (228B | gAAAAABrLo5FSXJj37aYaWUUjlfUNtNCoSqNGK11xdqwHju4ZWlWMaU2JL66JP4r9V0mlUUEe9DY...)
+[18:39:49] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (228B | gAAAAABrLo5FSXJj37aYaWUUjlfUNtNCoSqNGK11xdqwHju4ZWlWMaU2JL66JP4r9V0mlUUEe9DY...)
+[18:39:49] [VERIFY] Client received TEXT: 'Hello Client back from Server (Secure OBFS)!'
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (632B | gAAAAABrLo5FIoPbH6uBzz0GuZg65mPCcyjJ9G5KWvIHvNNLjfie2ti3yk1A6yK5JUqqSRxEeLAy...)
+[18:39:49] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (632B | gAAAAABrLo5FIoPbH6uBzz0GuZg65mPCcyjJ9G5KWvIHvNNLjfie2ti3yk1A6yK5JUqqSRxEeLAy...)
+[18:39:49] [VERIFY] Client->Server FILE matched byte-for-byte: 'received\test_secure-obfs\server\client_note.txt' (180B, sha256=6b6a79fbae83c6a9...)
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] Queued frame for HTTPS response (87716B | gAAAAABrLo5FB2ZUDetdfnc16HGZ3VUB53dMfrANOTs97I-xBfqR1qVmvpz-Xs2LZ9G0Id8optxL...)
+[18:39:49] [SRV-CARRIER] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (87716B | gAAAAABrLo5FB2ZUDetdfnc16HGZ3VUB53dMfrANOTs97I-xBfqR1qVmvpz-Xs2LZ9G0Id8optxL...)
+[18:39:49] [CLI-CARRIER] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (87716B | gAAAAABrLo5FB2ZUDetdfnc16HGZ3VUB53dMfrANOTs97I-xBfqR1qVmvpz-Xs2LZ9G0Id8optxL...)
+[18:39:49] [VERIFY] Server->Client FILE matched byte-for-byte: 'received\test_secure-obfs\client\server_blob.bin' (49152B, sha256=4adda6c8a11033fd...)
+[18:39:49] [VERIFY] HTTPS OBFS carrier confirmed (TLS + POST/GET /api/obfs request/response bodies).
+[18:39:49] [PASS] Mode Secure OBFS (secure-obfs) PASSED all bidirectional text, file, and carrier checks.
+[18:39:50] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
+[18:39:50] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
+[18:39:50] [WRONG-KEY] === Testing Wrong-Key Rejection in Secure (secure) | port=16402 ===
+[18:39:50] [SRV-CARRIER] [TCP-SRV] Listening on 127.0.0.1:16402 (4B length prefixead framing)
+[18:39:50] [SRV-CARRIER] [TCP-SRV] Client connected from 127.0.0.1:51484
+[18:39:50] [CLI-CARRIER] [TCP-CLI] Connected to 127.0.0.1:16402 (4B length-prefixed framing)
+[18:39:50] [CLI-CARRIER] [TCP-CLI] SENT frame (228B | gAAAAABrLo5Gg8YBzVUuT5GFN3BqEN1p0i4kmldvfk3S8kQo1CzW5nTpiMT2XQRrVo6A0FbKFTH0...)
+[18:39:50] [SRV-CARRIER] [TCP-SRV] RECV frame (228B | gAAAAABrLo5Gg8YBzVUuT5GFN3BqEN1p0i4kmldvfk3S8kQo1CzW5nTpiMT2XQRrVo6A0FbKFTH0...)
+[18:39:50] [PASS] Wrong-key rejection PASSED in Secure: WRONG_KEY_OR_CORRUPT: Fernet decryption failed (wrong shared key, plaintext on secure channel, or tampered ciphertext)
+[18:39:50] [SRV-CARRIER] [TCP-SRV] Client 127.0.0.1:51484 disconnected
+[18:39:50] [CLI-CARRIER] [TCP-CLI] Client carrier closed
+[18:39:50] [SRV-CARRIER] [TCP-SRV] Server carrier stopped
+[18:39:50] [WRONG-KEY] === Testing Wrong-Key Rejection in Secure OBFS (secure-obfs) | port=16445 ===
+[18:39:50] [SRV-CARRIER] [HTTPS-SRV] Listening on https://127.0.0.1:16445/api/obfs (TLS cert=certs/server.crt)
+[18:39:50] [SRV-CARRIER] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
+[18:39:50] [CLI-CARRIER] [HTTPS-CLI] Connected to https://127.0.0.1:16445/api/obfs -> 200 (DaemonSMHC OK (secure-obfs)) [verified via certs/server.crt]
+[18:39:50] [SRV-CARRIER] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (228B | gAAAAABrLo5GUwBWoeJTSoN0Fu9Tu3Cmkvs3iWLvQ866XU25tSc1V7ni3JthSdzOnfTptQng_Qpo...)
+[18:39:50] [CLI-CARRIER] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (228B | gAAAAABrLo5GUwBWoeJTSoN0Fu9Tu3Cmkvs3iWLvQ866XU25tSc1V7ni3JthSdzOnfTptQng_Qpo...)
+[18:39:50] [PASS] Wrong-key rejection PASSED in Secure OBFS: WRONG_KEY_OR_CORRUPT: Fernet decryption failed (wrong shared key, plaintext on secure channel, or tampered ciphertext)
+[18:39:51] [CLI-CARRIER] [HTTPS-CLI] HTTPS client closed
+[18:39:51] [SRV-CARRIER] [HTTPS-SRV] HTTPS carrier stopped
+[18:39:51] [SUMMARY] ====================================================================
+[18:39:51] [SUMMARY] ALL 4 MODES + WRONG-KEY REJECTION PASSED
+[18:39:51] [SUMMARY] Modes verified: Default, Secure, OBFS, Secure OBFS
+[18:39:51] [SUMMARY] Saved full evidence log: evidence\test_all_modes.log
+[18:39:51] [SUMMARY] ====================================================================

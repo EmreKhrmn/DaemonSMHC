@@ -6,3 +6,15 @@
 [23:00:18] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (204B | gAAAAABrLXnSEMt-O3PXWaFjVK4MjeyoBwEh5KZfMX9KrwJJi9xIxDN4SgB8U-rD_NfVYySrxfiE...)
 [23:01:12] [HTTPS-CLI] Poll interrupted: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
 [23:01:14] [HTTPS-CLI] HTTPS client closed
+[19:05:36] [HTTPS-CLI] Connected to https://127.0.0.1:5443/api/obfs -> 200 (DaemonSMHC OK (secure-obfs)) [verified via certs/server.crt]
+[19:05:36] [CLI] Mode=Secure OBFS | Encrypt=True (key_fp=0c32f18f1c33) | Carrier=HTTPS
+[19:06:21] [CRYPTO] Encrypted 123B JSON -> 248B | gAAAAABrLpR9D_jVG-XXpeDFAyE-jyOKDkZsn5CEONK7P86GocnUzHlL-9DrzKBwjs3gxAFp5MrS...
+[19:06:21] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (248B | gAAAAABrLpR9D_jVG-XXpeDFAyE-jyOKDkZsn5CEONK7P86GocnUzHlL-9DrzKBwjs3gxAFp5MrS...)
+[19:06:38] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (248B | gAAAAABrLpSOm2H8KLGTgIi1u3rhJe-Hi5yvBxHi9Co1u3UIrV0gefNqBI2Nhm6-rvmqhmrtwjrZ...)
+[19:06:38] [CRYPTO] Decrypted 248B ciphertext -> 124B JSON OK
+[19:06:44] [CRYPTO] Encrypted 415B JSON -> 632B | gAAAAABrLpSUXZRNd70fBWYKnu8CRiYbzzIaUU0YgrHOP_8IN33W1abLQpeRCnQhslgJ8ZDPAT24...
+[19:06:44] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (632B | gAAAAABrLpSUXZRNd70fBWYKnu8CRiYbzzIaUU0YgrHOP_8IN33W1abLQpeRCnQhslgJ8ZDPAT24...)
+[19:06:46] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (87716B | gAAAAABrLpSWqrM352_C7NSjwGDwHaqpBSuL3NSSXx0IgrEiRtXnmFAaz583Y0jdJ-ZqngrtSpbA...)
+[19:06:46] [CRYPTO] Decrypted 87716B ciphertext -> 65713B JSON OK
+[19:06:46] [FILE OK] Saved 'received/client\secure-obfs\server_blob.bin' (49152B, sha256=4adda6c8a11033fde7106eea22e3ea89e83fe9ed6b983e7e389d41a1824c7675 MATCH)
+[19:07:12] [HTTPS-CLI] HTTPS client closed

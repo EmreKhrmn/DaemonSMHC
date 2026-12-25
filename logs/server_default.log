@@ -1,0 +1,10 @@
+[18:44:20] [TCP-SRV] Listening on 127.0.0.1:5400 (4B length prefixead framing)
+[18:44:20] [SRV] Mode=Default | Encrypt=False (key_fp=NONE) | Carrier=TCP
+[18:44:26] [TCP-SRV] Client connected from 127.0.0.1:61016
+[18:45:17] [TCP-SRV] RECV frame (109B | {"sender":"Client","text":"Test 1 ; Hello Server in Default mode (plain TCP)...)
+[18:45:35] [TCP-SRV] SENT frame (109B | {"sender":"Server","text":"Test 2 ; Hey Client, got it in plaintext over TCP...)
+[18:46:12] [TCP-SRV] RECV frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:46:12] [FILE OK] Saved 'received/server\default\client_note.txt' (180B, sha256=6b6a79fbae83c6a99db65a3bc1881989b66302d1a1c4d847b92815fec7c55d4f MATCH)
+[18:46:21] [TCP-SRV] SENT frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:49:24] [TCP-SRV] Client 127.0.0.1:61016 disconnected
+[18:49:30] [TCP-SRV] Server carrier stopped

@@ -1,0 +1,8 @@
+[19:02:49] [HTTPS-CLI] Connected to https://127.0.0.1:5443/api/obfs -> 200 (DaemonSMHC OK (obfs)) [verified via certs/server.crt]
+[19:02:49] [CLI] Mode=OBFS | Encrypt=False (key_fp=NONE) | Carrier=HTTPS
+[19:03:14] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (117B | {"sender":"Client","text":"Test 6 ; Hello Server over HTTPS OBFS (no app enc...)
+[19:03:28] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (119B | {"sender":"Server","text":"Test 7 ; Hey Client, replying inside an HTTPS res...)
+[19:03:34] [HTTPS-CLI] POST /api/obfs -> 200 REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[19:03:36] [HTTPS-CLI] GET /api/obfs <- 200 OK RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[19:03:36] [FILE OK] Saved 'received/client\obfs\server_blob.bin' (49152B, sha256=4adda6c8a11033fde7106eea22e3ea89e83fe9ed6b983e7e389d41a1824c7675 MATCH)
+[19:04:49] [HTTPS-CLI] HTTPS client closed

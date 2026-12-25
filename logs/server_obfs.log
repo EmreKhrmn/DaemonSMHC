@@ -1,0 +1,11 @@
+[19:02:48] [HTTPS-SRV] Listening on https://127.0.0.1:5443/api/obfs (TLS cert=certs/server.crt)
+[19:02:48] [SRV] Mode=OBFS | Encrypt=False (key_fp=NONE) | Carrier=HTTPS
+[19:02:49] [HTTPS-SRV] GET /api/health -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) from 127.0.0.1
+[19:03:14] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (117B | {"sender":"Client","text":"Test 6 ; Hello Server over HTTPS OBFS (no app enc...)
+[19:03:28] [HTTPS-SRV] Queued frame for HTTPS response (119B | {"sender":"Server","text":"Test 7 ; Hey Client, replying inside an HTTPS res...)
+[19:03:28] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (119B | {"sender":"Server","text":"Test 7 ; Hey Client, replying inside an HTTPS res...)
+[19:03:34] [HTTPS-SRV] POST /api/obfs (TLSv1.3/TLS_AES_256_GCM_SHA384) REQ body (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[19:03:34] [FILE OK] Saved 'received/server\obfs\client_note.txt' (180B, sha256=6b6a79fbae83c6a99db65a3bc1881989b66302d1a1c4d847b92815fec7c55d4f MATCH)
+[19:03:36] [HTTPS-SRV] Queued frame for HTTPS response (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[19:03:36] [HTTPS-SRV] GET /api/obfs -> 200 OK (TLSv1.3/TLS_AES_256_GCM_SHA384) RES body (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[19:04:50] [HTTPS-SRV] HTTPS carrier stopped

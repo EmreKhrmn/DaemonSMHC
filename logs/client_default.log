@@ -1,0 +1,8 @@
+[18:44:26] [TCP-CLI] Connected to 127.0.0.1:5400 (4B length-prefixed framing)
+[18:44:26] [CLI] Mode=Default | Encrypt=False (key_fp=NONE) | Carrier=TCP
+[18:45:17] [TCP-CLI] SENT frame (109B | {"sender":"Client","text":"Test 1 ; Hello Server in Default mode (plain TCP)...)
+[18:45:35] [TCP-CLI] RECV frame (109B | {"sender":"Server","text":"Test 2 ; Hey Client, got it in plaintext over TCP...)
+[18:46:12] [TCP-CLI] SENT frame (415B | {"data":"RGFlbW9uU01IQyBQcm9qZWN0IDRCIHZlcmlmaWNhdGlvbiBmaWxlLgpUZXN0aW5nIGJ...)
+[18:46:21] [TCP-CLI] RECV frame (65713B | {"data":"DTJXfKHG6xA1Wn+kye4TOF2Cp8zxFjtgharP9Bk+Y4it0vccQWaLsNX6H0RpjrPY/SJ...)
+[18:46:21] [FILE OK] Saved 'received/client\default\server_blob.bin' (49152B, sha256=4adda6c8a11033fde7106eea22e3ea89e83fe9ed6b983e7e389d41a1824c7675 MATCH)
+[18:49:24] [TCP-CLI] Client carrier closed

@@ -1,0 +1,17 @@
+[18:50:00] [TCP-CLI] Connected to 127.0.0.1:5400 (4B length-prefixed framing)
+[18:50:00] [CLI] Mode=Secure | Encrypt=True (key_fp=0c32f18f1c33) | Carrier=TCP
+[18:50:21] [CRYPTO] Encrypted 116B JSON -> 248B | gAAAAABrLpC9L21FhUz39mLiyPbSpnwQwlJK49sxy9_wLRbrRy4rXXR7Lvq2IaIkPL4gpG2HGNfu...
+[18:50:21] [TCP-CLI] SENT frame (248B | gAAAAABrLpC9L21FhUz39mLiyPbSpnwQwlJK49sxy9_wLRbrRy4rXXR7Lvq2IaIkPL4gpG2HGNfu...)
+[18:50:34] [TCP-CLI] RECV frame (248B | gAAAAABrLpDKfxOwu-k1p10j0prh0EFsvdRmdZkDypyJ2XKPvx_qnjfjjwop-pd0Zk6CXsPqo8w7...)
+[18:50:34] [CRYPTO] Decrypted 248B ciphertext -> 124B JSON OK
+[18:50:47] [CRYPTO] Encrypted 415B JSON -> 632B | gAAAAABrLpDX7pXw28WAJ07P-FnSp8BL7X8BA72VFYRqwsonuitzQ-RrGZc_t50LoFjeNysGwg-h...
+[18:50:47] [TCP-CLI] SENT frame (632B | gAAAAABrLpDX7pXw28WAJ07P-FnSp8BL7X8BA72VFYRqwsonuitzQ-RrGZc_t50LoFjeNysGwg-h...)
+[18:50:50] [TCP-CLI] RECV frame (87716B | gAAAAABrLpDaNrzwd7WwQl0rrIFVnQv6ss5RS8qSNtX9sswv2LwFrw0IsVKBlO4TkQFlztUEn3SJ...)
+[18:50:50] [CRYPTO] Decrypted 87716B ciphertext -> 65713B JSON OK
+[18:50:50] [FILE OK] Saved 'received/client\secure\server_blob.bin' (49152B, sha256=4adda6c8a11033fde7106eea22e3ea89e83fe9ed6b983e7e389d41a1824c7675 MATCH)
+[18:55:35] [TCP-CLI] Client carrier closed
+[18:55:51] [TCP-CLI] Connected to 127.0.0.1:5400 (4B length-prefixed framing)
+[18:55:51] [CLI] Mode=Secure | Encrypt=True (key_fp=0967170ee711) | Carrier=TCP
+[18:56:03] [CRYPTO] Encrypted 116B JSON -> 248B | gAAAAABrLpITMC1k7SBABdxDSpoxNOvLjlquB_VCuW_VsEaDCy8kmuH1uM13Ub_JMN9b5xnWAqJP...
+[18:56:03] [TCP-CLI] SENT frame (248B | gAAAAABrLpITMC1k7SBABdxDSpoxNOvLjlquB_VCuW_VsEaDCy8kmuH1uM13Ub_JMN9b5xnWAqJP...)
+[18:59:11] [TCP-CLI] Client carrier closed
