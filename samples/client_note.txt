@@ -1,0 +1,3 @@
+DaemonSMHC Project 4B verification file.
+Testing bidirectional text & file transfer across Default, Secuıre, OBFS, and Secure OBFS.
+Line 3: Unicode check -> Adana / Turkiye 2026.
