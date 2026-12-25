@@ -1,0 +1,23 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Runtime output, generated selfsigned certs, and downloaded files
+logs/
+received/
+certs/
+
+# OS files & local submission archives
+Thumbs.db
+.DS_Store
+*.zip
